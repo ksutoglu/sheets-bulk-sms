@@ -21,7 +21,7 @@ No server, no database, no extra app: your team keeps the customer list in a spr
 
 | Name | Phone | Message | Send At | Status |
 |---|---|---|---|---|
-| Ayşe Yılmaz | 5551112233 | Merhaba {name}, siparişiniz kargoya verildi. | | SENT 06.12.2026 10:02 |
+| Jane Smith | 5551112233 | Hi {name}, your order has been shipped. | | SENT 06.12.2026 10:02 |
 | John Doe | 5554445566 | Hi {name}, our spring sale starts tomorrow! | 2026-03-01 10:00:00 | |
 
 `SMS ▸ Create sample sheet` creates this for you.
@@ -49,7 +49,7 @@ Apps Script editor → **Triggers** → add a time-driven trigger for `sendPendi
 
 Uses the [VatanSMS](https://www.vatansms.net) `1toN` REST endpoint. Switching providers only means rewriting `sendSms_()` — everything else is provider-agnostic.
 
-> ⚠️ For commercial/marketing messages in Turkey, recipients must have consent registered in İYS; set `MESSAGE_CONTENT_TYPE` to `ticari`.
+> ⚠️ For commercial/marketing messages in Turkey, recipients must have consent registered in the national opt-in system (IYS); set `MESSAGE_CONTENT_TYPE` to `ticari` (commercial).
 
 ## 🔒 Security
 

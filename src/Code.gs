@@ -123,7 +123,7 @@ function createSampleSheet() {
   const c = CONFIG.COLUMNS;
   sheet.getRange(1, 1, 3, 5).setValues([
     [c.NAME, c.PHONE, c.MESSAGE, c.SEND_AT, c.STATUS],
-    ['Ayşe Yılmaz', '5551112233', 'Merhaba {name}, siparişiniz kargoya verildi.', '', ''],
+    ['Jane Smith', '5551112233', 'Hi {name}, your order has been shipped.', '', ''],
     ['John Doe', '5554445566', 'Hi {name}, our spring sale starts tomorrow!', '2026-03-01 10:00:00', ''],
   ]);
   sheet.setFrozenRows(1);
